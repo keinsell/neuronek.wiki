@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Web Archive (NEU)" type="StardustRunConfiguration" factoryName="save-as-zip">
+    <option name="folderPath" value="$PROJECT_DIR$/dist" />
+    <option name="instanceId" value="NEU" />
+    <option name="instanceName" value="Neuronek" />
+    <method v="2" />
+  </configuration>
+</component>

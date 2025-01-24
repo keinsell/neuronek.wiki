@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/xhtml-entities.dtd">
+<topic
+        id="introduction"
+        title="Introduction"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://resources.jetbrains.com/writerside/1.0/topic.v2.xsd">
+
+    <show-structure depth="3"/>
+
+    <link-summary>Information on quick installation and use of packages</link-summary>
+    <card-summary>Information on quick installation and use of packages</card-summary>
+    <web-summary>Information on quick installation and use of packages</web-summary>
+
+    <chapter id="installation" title="Installation">
+        <p>
+            Install the package using the console command:
+        </p>
+        <code-block lang="bash">
+<!--            %install-common%-->
+        </code-block>
+    </chapter>
+
+    <!--    <chapter id="managing_locales" title="Managing locales">-->
+    <!--        <chapter id="add_locales" title="Add locales">-->
+    <!--            <include element-id="now-use-add-locales" from="library-descriptions.topic"/>-->
+    <!--        </chapter>-->
+
+    <!--        <chapter id="update_locales" title="Update locales">-->
+    <!--            <include element-id="now-use-update-locales" from="library-descriptions.topic"/>-->
+    <!--            <include element-id="library-needs-locales-facade" from="library-needs.topic"/>-->
+    <!--        </chapter>-->
+    <!--    </chapter>-->
+
+    <!--    <chapter id="routes" title="Routes">-->
+    <!--        <include element-id="via_localization_group" from="packages-routes.topic"/>-->
+    <!--    </chapter>-->
+
+    <!--    <chapter id="models" title="Models">-->
+    <!--        <include element-id="get_translation" from="packages-models.topic"/>-->
+    <!--        <include element-id="set_translations" from="packages-models.topic"/>-->
+    <!--    </chapter>-->
+
+    <!--    <chapter id="json_fallback" title="JSON Fallback">-->
+    <!--        <include element-id="usage_section" from="packages-json-fallback.topic"/>-->
+    <!--    </chapter>-->
+
+</topic>

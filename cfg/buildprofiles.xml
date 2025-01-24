@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE buildprofiles SYSTEM "https://resources.jetbrains.com/writerside/1.0/build-profiles.dtd">
+<buildprofiles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="https://resources.jetbrains.com/writerside/1.0/build-profiles.xsd">
+    <build-profile instance="NEU">
+        <variables>
+            <download-title>Latest Releases</download-title>
+            <download-page>https://github.com/keinsell/neuronek/releases</download-page>
+            <showDownloadButton>true</showDownloadButton>
+            <primary-color>iris</primary-color>
+            <color-preset>vivid</color-preset>
+            <noindex-content>false</noindex-content>
+            <feedback-support>true</feedback-support>
+            <enable-contribution>true</enable-contribution>
+            <offline-docs>true</offline-docs>
+        </variables>
+        <sitemap priority="0.35" change-frequency="monthly"/>
+    </build-profile>
+
+</buildprofiles>

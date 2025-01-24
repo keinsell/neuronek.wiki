@@ -1,4 +1,8 @@
-Once you have followed NEU-A-12 (or decided to see what's app has to offer) - your starting point should be reading initial `help` attached to the command line application (you run `neuronek --help`). However, since you are there, let's just do an overview of the cherry that application has right now.
+# Basic Usage
+
+Once you have followed NEU-A-12 (or decided to see what's app has to offer) - your starting point should be reading
+initial `help` attached to the command line application (you run `neuronek --help`). However, since you are there, let's
+just do an overview of the cherry that application has right now.
 
 ## Ingestion Journaling
 
