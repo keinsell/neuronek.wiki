@@ -1,1 +1,6 @@
 - [ ] https://doc.rust-lang.org/nightly/cargo/reference/unstable.html#artifact-dependencies
+- [ ] Rewrite contributors of repository
+- [ ] Develop landing page
+   - Landing Page should be deployed with [Github Pages](https://pages.github.com)
+   - Landing Page should contain release binaries, cargo documentation (or mdbook) and installation guide.
+- [ ] Develop Server
