@@ -4,3 +4,4 @@
    - Landing Page should be deployed with [Github Pages](https://pages.github.com)
    - Landing Page should contain release binaries, cargo documentation (or mdbook) and installation guide.
 - [ ] Develop Server
+- [ ] Application should be always available under latest tag (as latest stable version). https://github.blog/changelog/2022-10-21-explicitly-set-the-latest-release/
